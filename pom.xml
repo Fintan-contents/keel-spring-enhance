@@ -186,7 +186,7 @@
             バージョンは Maven Central metadata の <release> で実在確認済み(取得2026-08-10、
             https://repo1.maven.org/maven2/org/sonatype/central/central-publishing-maven-plugin/maven-metadata.xml)。
             <autoPublish> は未指定(デフォルトfalse=公開にはCentral Portal UIでの手動操作が必要)。
-            自動公開へ変更する場合は殿の判断で <autoPublish>true</autoPublish> を追加すること。
+            自動公開へ変更する場合はリポジトリ管理者の判断で <autoPublish>true</autoPublish> を追加すること。
           -->
           <plugin>
             <groupId>org.sonatype.central</groupId>
