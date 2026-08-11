@@ -23,11 +23,14 @@
  */
 package jp.fintan.keel.spring.web.token.transaction;
 
+import java.io.Serial;
+
 /**
  * Thrown when transaction token is invalid<br>
  */
 public class InvalidTransactionTokenException extends RuntimeException {
 
+    @Serial
     private static final long serialVersionUID = 1L;
 
     private static final String DEFAULT_MESSAGE = "Invalid Transaction Token Exception !!!";

@@ -36,7 +36,8 @@
   </scm>
 
   <properties>
-    <org.springframework.boot.version>3.2.0</org.springframework.boot.version>
+    <maven.compiler.parameters>true</maven.compiler.parameters>
+    <org.springframework.boot.version>4.1.0</org.springframework.boot.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     <java.version>17</java.version>
@@ -132,7 +133,7 @@
       <plugin>
         <groupId>com.github.spotbugs</groupId>
         <artifactId>spotbugs-maven-plugin</artifactId>
-        <version>4.7.3.0</version>
+        <version>4.9.8.5</version>
         <configuration>
           <excludeFilterFile>${project.basedir}/../../tools/spotbugs/spotbugs-exclude.xml</excludeFilterFile>
           <plugins>
