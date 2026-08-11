@@ -23,6 +23,7 @@
  */
 package jp.fintan.keel.spring.web.token.transaction;
 
+import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -33,6 +34,7 @@ public class TransactionToken implements Serializable {
     /**
      * serial version UID.
      */
+    @Serial
     private static final long serialVersionUID = -917084514722659745L;
 
     /**

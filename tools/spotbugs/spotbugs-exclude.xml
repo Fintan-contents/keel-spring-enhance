@@ -15,6 +15,19 @@
         <Class name="jp.fintan.keel.spring.web.token.transaction.TransactionTokenInfoStore"/>
     </Match>
 
+    <!-- コンストラクタが引数検証のためにIllegalArgumentExceptionを送出しているが、
+         意図した引数チェックであり、いずれも例外送出時点で可変な状態を外部へ公開していないため許容する。
+         (CT_CONSTRUCTOR_THROWはSpotBugs 4.8で追加された検出器であり、本除外は
+          spotbugs-maven-plugin 4.7.3.0→4.9.8.5 の更新に伴って必要になったもの。
+          既存コードの挙動は変更していない) -->
+    <Match>
+        <Bug pattern="CT_CONSTRUCTOR_THROW"/>
+        <Or>
+            <Class name="jp.fintan.keel.spring.web.token.TokenStringGenerator"/>
+            <Class name="jp.fintan.keel.spring.web.token.transaction.HttpSessionTransactionTokenStore"/>
+        </Or>
+    </Match>
+
     <!-- ミュータブルなオブジェクトを許容する -->
     <Match>
         <Or>
